@@ -1,8 +1,5 @@
 O **MyGym** é um sistema simples de gestão de academia, criado como projeto de portfólio de **Qualidade de Software (QA)**. O objetivo principal não é o sistema em si, mas servir de base para aplicar, na prática, técnicas de teste de software: planejamento, projeto de casos de teste, execução, reporte de defeitos e automação.[text](url)
 
-Projeto de Portfólio Pessoal 
-Autor: Mariana Denarde
-
 ## Funcionalidades
 
 | Módulo | Descrição |
@@ -29,7 +26,3 @@ Autor: Mariana Denarde
 - ✅ Casos de teste
 - 🐞 Relatórios de bugs
 - 🤖 Testes automatizados
-
-## Status
-
-🚧 Em desenvolvimento
