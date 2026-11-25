@@ -17,7 +17,7 @@ O **MyGym** é um sistema simples de gestão de academia, criado como projeto de
 - Aluno inadimplente há mais de 30 dias fica bloqueado para registrar presença.
 - Apenas uma presença por aluno por dia.
 
-> As regras completas estão na página [Regras de Negócio](Regras-de-Negocio).
+> As regras completas estão na página [Requisitos e Regras de Negócio](Requisitos e Regras de Negócio).
 
 ## Estrutura da documentação
 
