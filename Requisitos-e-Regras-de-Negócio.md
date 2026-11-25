@@ -1,3 +1,5 @@
+# Regras de Negócio – MyGym
+
 Esta página reúne as regras de negócio do sistema MyGym. Cada regra tem um identificador (RN) para ser referenciada nos casos de teste e nos relatórios de bugs.
 
 ---
